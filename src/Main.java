@@ -1,16 +1,8 @@
-import java.util.Locale;
 import java.util.Scanner;
 
 public class Main {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
-
-        int a = 1_500_000_000;
-        int b = 1_500_000_000;
-        int c = 1_500_000_000;
-
-        long media = ((long) a +b+c) /3;
-        System.out.println(media);
 
         System.out.println("Digite o nome do Paciente:");
         String name = readString(scanner, "O nome do paciente deve ser preenchido corretamente:");
