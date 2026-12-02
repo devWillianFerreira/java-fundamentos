@@ -4,13 +4,19 @@ import java.util.Scanner;
 public class Main {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
-        scanner.useLocale(Locale.forLanguageTag("pt-BR"));
+
+        int a = 1_500_000_000;
+        int b = 1_500_000_000;
+        int c = 1_500_000_000;
+
+        long media = ((long) a +b+c) /3;
+        System.out.println(media);
 
         System.out.println("Digite o nome do Paciente:");
         String name = readString(scanner, "O nome do paciente deve ser preenchido corretamente:");
 
         System.out.println("Digite a idade do Paciente");
-        int age = readInt(scanner, "A idade informada é inválida. O valor deve estar compreendido entre 0 e 120 anos.", 1, 120);
+        int age = readInt(scanner, "A idade informada é inválida. O valor deve estar compreendido entre 1 e 120 anos.", 1, 120);
 
         System.out.println("Digite a temperatura do paciente:");
          double temperature = readDouble(scanner, "A temperatura informada é inválida. O valor deve estar compreendido entre 0 e 50.", 0, 50);
@@ -91,11 +97,12 @@ public class Main {
 
 
         if ((age > 65 && oxygenSaturation <= 92) || oxygenSaturation <= 89 ||
-                painClassification == 10 || temperature >= 40) {
+                painClassification == 10 || (temperature >= 40 || temperature < 34)) {
             priority = "Alta Prioridade";
-        } else if (oxygenSaturation <= 94 || (temperature >= 38 && temperature <= 39.9) || (painClassification >= 6 && painClassification <= 9) || age > 65) {
+        } else if (oxygenSaturation <= 94 || temperature >= 34 && temperature < 35 || temperature >= 38 || painClassification >= 6 && painClassification <= 9 || age > 65) {
             priority = "Média Prioridade";
-        } else {
+        }
+        else {
             priority = "Baixa Prioridade";
         }
         return priority;
@@ -105,7 +112,7 @@ public class Main {
         System.out.println("================================================");
         System.out.println("NOME: " + name);
         System.out.println("IDADE: " + age);
-        System.out.println("TEMPERATURA: " + temperature);
+        System.out.println("TEMPERATURA: " + temperature + "°C");
         System.out.println("saturação de O₂: " + oxygenSaturation + "%");
         System.out.println("CLASSIFICAÇÃO DE DOR: " + painClassification);
         System.out.println("PRIORIDADE: " + priority);
