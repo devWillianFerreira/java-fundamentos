@@ -108,8 +108,8 @@ Dessa forma, um paciente que atende critérios de mais de um nível sempre receb
 Com o JDK instalado:
 
 ```bash
-javac Main.java
-java Main
+javac src/Main.java
+java -cp src Main
 ```
 
 Exemplo de saída:
