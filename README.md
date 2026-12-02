@@ -19,7 +19,7 @@ Um sistema simples de triagem que classifica pacientes em três níveis de prior
 
 ## Regras de classificação
 
-### 🔴 VERMELHO — Alta prioridade
+### 🔴 Alta prioridade
 Atendimento imediato na simulação.
 
 O paciente é classificado como **VERMELHO** se apresentar **pelo menos uma** destas condições:
@@ -29,7 +29,7 @@ O paciente é classificado como **VERMELHO** se apresentar **pelo menos uma** de
 - Dor **igual a 10**
 - Idade **acima de 65 anos** e saturação **menor ou igual a 92%**
 
-### 🟡 AMARELO — Prioridade intermediária
+### 🟡 Prioridade intermediária
 Atendimento prioritário, mas sem os critérios de alta prioridade.
 
 O paciente é classificado como **AMARELO** se apresentar **pelo menos uma** destas condições:
@@ -39,7 +39,7 @@ O paciente é classificado como **AMARELO** se apresentar **pelo menos uma** des
 - Dor **entre 6 e 9**
 - Idade **acima de 65 anos**
 
-### 🟢 VERDE — Baixa prioridade
+### 🟢 Baixa prioridade
 Atendimento sem urgência aparente na simulação.
 
 O paciente é classificado como **VERDE** quando **todas** as condições abaixo forem atendidas:
